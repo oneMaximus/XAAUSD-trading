@@ -1,0 +1,20 @@
+{
+  "signal": "FLAT",
+  "score": -0.1637,
+  "threshold": 0.55,
+  "reason": "Score -0.1637 within \u00b10.55 band \u2014 No directional edge",
+  "timestamp": "2026-04-10 15:09 UTC",
+  "trade_armed": false,
+  "total_articles": 64,
+  "source_scores": {
+    "AlphaVantage": -0.1535,
+    "Bloomberg Markets": -0.0955,
+    "FT Markets": -0.1275,
+    "MarketWatch Gold": -0.5007,
+    "NewsAPI": -0.3693
+  },
+  "positive_count": 19,
+  "negative_count": 28,
+  "neutral_count": 17,
+  "avg_confidence": 0.8395
+}
